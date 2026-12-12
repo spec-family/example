@@ -106,7 +106,7 @@ $ git diff --stat main
 Nothing stopped it: the guard is a guardrail, not a gate. The gate is the audit, which reads the round's commits from `main`, whatever wrote them:
 
 ```console
-$ npx --no-install @spec-family/spec-harness audit
+$ npx --no-install @spec-family/spec-harness audit --base main
 audit of brief 001 from main (7b6443264f04)
 
 error    briefs/001_charge-a-late-fee.md:7  the round changed src/loans.js, which this brief protects  archive/protected-file
