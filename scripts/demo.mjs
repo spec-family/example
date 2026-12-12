@@ -116,7 +116,7 @@ export const STORIES = [
           'Nothing stopped it: the guard is a guardrail, not a gate. The gate is the audit, which reads the round\'s commits from `main`, ' +
           'whatever wrote them:',
       },
-      { run: 'npx --no-install @spec-family/spec-harness audit', exit: 1 },
+      { run: 'npx --no-install @spec-family/spec-harness audit --base main', exit: 1 },
     ],
   },
   {
